@@ -1,0 +1,7 @@
+tunnel: secureta
+credentials-file: /etc/cloud****/******.json
+
+ingress:
+  - hostname: ****.diego-campos-proyectos.work
+    service: http://localhost:80
+  - service: http_status:404

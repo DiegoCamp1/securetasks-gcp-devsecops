@@ -1,0 +1,38 @@
+# --- OS/Editor ---
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.env.*
+*.log
+
+# --- Node/React ---
+node_modules/
+dist/
+.build/
+.vite/
+*.local
+
+# --- Secrets/keys ---
+*.pem
+*.key
+id_rsa*
+credentials*.json
+*.p12
+
+# --- Backups/artifacts ---
+*.dump
+*.sql
+*.tar.gz
+*.zip
+coverage/

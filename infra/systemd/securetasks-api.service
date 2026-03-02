@@ -1,0 +1,21 @@
+[Unit]
+Description=SecureTasks API (Gunicorn/Uvicorn)
+After=network.target
+
+[Service]
+User=securetasks-app
+Group=securetasks-app
+WorkingDirectory=/opt/securetasks/backend
+EnvironmentFile=/etc/securetasks/securetasks-api.env
+
+ExecStart=/opt/securetasks/backend/.venv/bin/gunicorn \
+  -k uvicorn.workers.UvicornWorker \
+  -b 127.0.0.1:8000 \
+  --workers 2 \
+  app.main:app
+
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
