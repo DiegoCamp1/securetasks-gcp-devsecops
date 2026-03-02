@@ -50,3 +50,32 @@ pip install -r requirements.txt
 cp .env.example .env
 alembic upgrade head
 uvicorn app.main:app --reload
+
+Frontend
+cd frontend
+npm install
+cp .env.example .env
+npm run dev
+Operations / Runbooks
+
+Deploy: docs/runbook-deploy.md
+
+Incident response: docs/runbook-incident.md
+
+Backup & restore: docs/runbook-backup-restore.md
+
+Roadmap
+
+Dockerfiles + docker-compose
+
+CI/CD (lint + tests + build)
+
+Observability (Prometheus/Grafana)
+
+
+Luego:
+
+```bash
+git add README.md
+git commit -m "docs: add professional project README"
+git push
